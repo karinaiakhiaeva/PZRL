@@ -1,0 +1,6 @@
+*.o
+*.exe
+vector_test
+test_main.cpp
+*.a
+.DS_Store
