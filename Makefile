@@ -1,12 +1,12 @@
 CXX = g++
 CXXFLAGS = -std=c++17 -Wall -Wextra -O2
 TARGET = vector_test
-TEST_SRC = test_main.cpp
+SOURCES = Vector.cpp main_vector.cpp
 
 all: $(TARGET)
 
-$(TARGET): Vector.cpp $(TEST_SRC)
-	$(CXX) $(CXXFLAGS) Vector.cpp $(TEST_SRC) -o $(TARGET)
+$(TARGET): $(SOURCES)
+	$(CXX) $(CXXFLAGS) $(SOURCES) -o $(TARGET)
 
 clean:
 	rm -f $(TARGET)
